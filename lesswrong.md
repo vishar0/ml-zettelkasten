@@ -1,7 +1,7 @@
 # LessWrong
 
 - **Created**: 2025-10-13
-- **Last Updated**: 2026-11-19
+- **Last Updated**: 2026-11-30
 - **Status**: `Not Started`
 - **Related**:
   - [[schmidhuber]] — his essays and historical write-ups have their own note.
@@ -17,7 +17,6 @@
 - [ ] [2015] [JacobCannell] [The Brain as a Universal Learning Machine](https://www.lesswrong.com/posts/9Yc7Pp7szcjPgPsjf/the-brain-as-a-universal-learning-machine)
 - [ ] [2022] [JacobCannell] [Brain Efficiency: Much More than You Wanted to Know](https://www.lesswrong.com/posts/xwBuoE9p8GE7RAuhd/brain-efficiency-much-more-than-you-wanted-to-know)
 - [ ] [2022] [janus] [Simulators](https://www.lesswrong.com/posts/vJFdjigzmcXMhNTsx/simulators)
-- [ ] [2019] [PaulChristiano] [What failure looks like](https://www.lesswrong.com/s/dxCZoP3TDaB8Acwjo/p/HBxe6wdjxK239zajf)
 - [X] [2021] [AdamMarblestone] [Next-generation brain mapping technology from a “longtermist” perspective](https://longitudinal.blog/2021/10/03/next-generation-brain-mapping-technology-from-a-longtermist-perspective)
 - [X] [2025] [AdamMarblestone] [Adam Marblestone's comments on Rich Sutton interview on Dwarkesh podcast](https://x.com/AdamMarblestone/status/1971915617172176988)
 - [ ] [2021] [DanielKokotajlo] [What 2026 looks like](https://www.alignmentforum.org/posts/6Xgy6CAf2jqHhynHL/what-2026-looks-like)
@@ -49,15 +48,23 @@
 - [ ] [2026-11] [DeepMindInstitute] [What comes after AGI?](https://institute.deepmind.com/essays/what-comes-after-agi)
 - [x] [2026-11] [DeanBall,OpenAI] [The Silent Consensus](https://openai.com/index/the-silent-consensus/)
   - > I think about this when I look at my baby son. I do not wish for him merely to be watched over by benevolent machines, however comfortable a life they might provide. I want him to inherit a world in which he can ask questions no one has thought to ask, build things no one has thought to build. I do not want him to have a nicer car with a plusher passenger seat. I want him to have the wheel.
-  - [ ] [2026-11] [lesswrong] [A Critique of Dean Ball's "The Silent Consensus"](https://www.lesswrong.com/posts/hcMcDfjyTMXr4EpHs/a-critique-of-dean-ball-s-the-silent-consensus)
+  - [x] [2026-11] [lesswrong] [A Critique of Dean Ball's "The Silent Consensus"](https://www.lesswrong.com/posts/hcMcDfjyTMXr4EpHs/a-critique-of-dean-ball-s-the-silent-consensus)
+- [ ] [2026-09] ["I am an AI Safety Researcher"](https://www.lesswrong.com/posts/HekpnSkrt89tMm3Dc/i-am-an-ai-safety-researcher)
+- [ ] [2026-11] [Linch] ["Handoff is not the plan" is not a plan](https://linch.substack.com/p/handoff-is-not-the-plan-is-not-a)
+- [ ] [2026-11] [VitalikButerin] [Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html)
 
 ## [Scott Alexander](https://www.astralcodexten.com/)
 
 - [ ] [2014] [Meditations on Moloch](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/)
+- [ ] [2017] [Meditative States As Feedback Loops](https://slatestarcodex.com/2017/09/20/meditative-states-as-mental-feedback-loops/)
+- [ ] [2021] [Jhanas and the Dark Room Problem](https://www.astralcodexten.com/p/jhanas-and-the-dark-room-problem)
+- [ ] [2022] [Unpredictable Reward, Predictable Happiness](https://www.astralcodexten.com/p/unpredictable-reward-predictable)
+- [ ] [2022] [Nick Cammarata On Jhana](https://www.astralcodexten.com/p/nick-cammarata-on-jhana)
 - [ ] [2023] [We're Not Platonists, We've Just Learned The Bitter Lesson](https://www.astralcodexten.com/p/were-not-platonists-weve-just-learned)
 - [ ] [2023] [Why I Am Not (As Much Of) A Doomer (As Some People)](https://www.astralcodexten.com/p/why-i-am-not-as-much-of-a-doomer)
 - [ ] [2025] [Introducing AI 2027](https://www.astralcodexten.com/p/introducing-ai-2027)
 - [ ] [2026] [Next-Token Predictor Is An AI's Job, Not Its Species](https://www.astralcodexten.com/p/next-token-predictor-is-an-ais-job)
+- [ ] [2026] [Against Against Handover](https://www.astralcodexten.com/p/against-against-handover)
 
 ## [sjbyrnes](http://sjbyrnes.com/)
 
@@ -95,6 +102,7 @@
 
 ## [Michael Nielsen](https://michaelnotebook.com/)
 
+- [x] [2015] [Neural Networks and Deep Learning](https://neuralnetworksanddeeplearning.com/) - [[book-nielsen-neural-networks]]
 - [ ] [2023] [Notes on Existential Risk from Artificial Superintelligence](https://michaelnotebook.com/xrisk/index.html)
 - [ ] [2025] [ASI existential risk: reconsidering alignment as a goal](https://michaelnotebook.com/xriskbrief/)
 
@@ -109,3 +117,16 @@
   - > **A pluralistic world with many different belief systems and ways of living requires there to be many different AI models, models that are not by default going to agree with each other**. This requires us to build a society where we don’t generally trust AI agents, and where we have strong, layered, and diverse cybersecurity. Just like democratic societies are loud and messy and built around elaborate sets of checks and balances. We need to regularly be reminded that we should trust the intentions of neither people nor AI systems. Efforts to ban unaligned AI models or make sure that all models align the same way are therefore actively harmful to building resilient individuals and societies.
   > Does this mean that I think people should not work on alignment? No. Lots of good technical work is motivated by AI alignment. Reinforcement learning from human feedback, for example. And models need post-training to be useful. We need more of this, **but it would be more honest to call it controllability research**.
   > What I do think is that people who work on AI safety should stop focusing on alignment or thinking that it could somehow be “solved” (which would seem to imply “solving” ethics, a major red flag as discussed above) and **start thinking harder about pluralistic futures where there’s not a single superintelligence, but a whole bunch of them and they can’t get along**. This might make for terrible wars or very good TV, depending on what tools we give them and safeguards we implement. **In a way, it’s great that the “alignment problem” is unsolvable, because “solving” it–and getting people in power to agree to the solution–would lay the groundwork for unprecedented oppression**.
+
+## [Paul Christiano](https://paulfchristiano.com/)
+
+- [ ] [2019] [What failure looks like](https://www.lesswrong.com/posts/HBxe6wdjxK239zajf/what-failure-looks-like)
+- [ ] [2022] [Where I agree and disagree with Eliezer](https://www.lesswrong.com/posts/CoZhXrhpQxpy9xw9y/where-i-agree-and-disagree-with-eliezer)
+- [ ] [2026] [Returning to ARC](https://www.lesswrong.com/posts/vLFh8HP3hyNy9MCwe/returning-to-arc)
+  - > mechanistic explanations for neural network behavior and then using those explanations to detect and address misalignment.
+  - > Modern AI systems are not aligned with human intent. We will likely train increasingly powerful models that take unintended actions in order to succeed at their task (or appear to succeed at their task). Developers can create environments that penalize bad behavior and then train or hill-climb on those environments. Unfortunately this could lead to models that still seek reward but simply try harder to avoid being penalized for bad behavior; the last few years of evidence have only made that failure look more likely.
+  - > Overall it seems quite possible that we will end up with models that are either reward-seeking or scheming, either of which could cause takeover attempts. We have only very crude tools to control how models generalize and there is no way to structure behavioral training to penalize these behaviors, so if we get unlucky with generalization we may not have many options to fix the problem.
+
+## [geohot](https://geohot.github.io/blog/)
+
+- [ ] [2026] [AI is Now Smarter than Me](https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html)
