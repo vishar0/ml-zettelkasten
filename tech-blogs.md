@@ -23,6 +23,7 @@
 ## [Chris Olah](https://colah.github.io/)
 
 - [ ] TODO
+- *Research Taste Exercises* — see [[how-to-do-research]]
 
 ## [Lilian Weng](https://lilianweng.github.io/)
 
