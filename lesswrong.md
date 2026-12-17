@@ -1,7 +1,7 @@
 # LessWrong
 
 - **Created**: 2025-10-13
-- **Last Updated**: 2026-11-30
+- **Last Updated**: 2026-12-17
 - **Status**: `Not Started`
 - **Related**:
   - [[schmidhuber]] — his essays and historical write-ups have their own note.
@@ -53,6 +53,21 @@
 - [ ] [2026-11] [Linch] ["Handoff is not the plan" is not a plan](https://linch.substack.com/p/handoff-is-not-the-plan-is-not-a)
 - [ ] [2026-11] [VitalikButerin] [Contra Scott on SURA](https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html)
 
+## Singularity
+
+- [ ] [1929] [JDBernal] [The World, the Flesh and the Devil](https://www.marxists.org/archive/bernal/works/1920s/soul/index.htm)
+- [ ] [1957] [JulianHuxley] [Transhumanism](https://en.wikipedia.org/wiki/Julian_Huxley)
+- [ ] [1993] [VernorVinge] [The Coming Technological Singularity](https://edoras.sdsu.edu/~vinge/misc/singularity.html)
+- [ ] [1995] [DavidPearce] [The Hedonistic Imperative](https://www.hedweb.com/hedab.htm)
+- [ ] [2005] [RayKurzweil] [The Singularity Is Near](https://en.wikipedia.org/wiki/The_Singularity_Is_Near)
+- [ ] [2005] [NickBostrom] [A History of Transhumanist Thought](https://nickbostrom.com/papers/history.pdf)
+- [ ] [2005] [NickBostrom] [The Fable of the Dragon-Tyrant](https://nickbostrom.com/fable/dragon)
+- [ ] [2008] [NickBostrom] [Letter from Utopia](https://nickbostrom.com/utopia)
+- [ ] [2008] [NickBostrom] [Why I Want to be a Posthuman When I Grow Up](https://nickbostrom.com/posthuman.pdf)
+- [ ] [2014] [NickBostrom] [Superintelligence: Paths, Dangers, Strategies](https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies)
+- [ ] [2024] [RayKurzweil] [The Singularity Is Nearer](https://en.wikipedia.org/wiki/The_Singularity_Is_Nearer)
+- [ ] [2024] [NickBostrom] [Deep Utopia: Life and Meaning in a Solved World](https://nickbostrom.com/deep-utopia/)
+
 ## [Scott Alexander](https://www.astralcodexten.com/)
 
 - [ ] [2014] [Meditations on Moloch](https://slatestarcodex.com/2014/07/30/meditations-on-moloch/)
@@ -98,7 +113,7 @@
 - [ ] [2020] [The Scaling Hypothesis](https://gwern.net/scaling-hypothesis)
 - [ ] [2025] [Guardian Angels: LLM Personalization for Productivity and Security](https://gwern.net/guardian-angel)
 - [ ] [2026] [Towards a Better Hutter Prize](https://gwern.net/hutter-prize) - [[compression]]
-- [ ] [1986] [RichardHamming] [You And Your Research](https://gwern.net/doc/science/1986-hamming)
+- [1986] [RichardHamming] *You and Your Research* (Gwern mirror) — see [[how-to-do-research]]
 
 ## [Michael Nielsen](https://michaelnotebook.com/)
 
