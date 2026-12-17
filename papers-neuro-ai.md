@@ -1,7 +1,7 @@
 # Neuro AI
 
 - **Created**: 2025-10-01
-- **Last Updated**: 2025-11-09
+- **Last Updated**: 2026-12-05
 - **Status**: `In Progress`
 
 ---
@@ -20,6 +20,7 @@
 - [ ] 2025 [Ed Boyden, Konrad Kording] Whole-brain, bottom-up neuroscience: The time for it is now - [blog](https://www.thetransmitter.org/computational-neuroscience/whole-brain-bottom-up-neuroscience-the-time-for-it-is-now/)
 - [ ] [2020] A natural lottery ticket winner: Reinforcement learning with ordinary neural circuits
 - [ ] [2021] Can a fruit fly learn word embeddings? <https://arxiv.org/abs/2101.06887>
+- [ ] [2021] [David Barack, John Krakauer] Two views on the cognitive brain - [paper](https://www.nature.com/articles/s41583-021-00448-6)
 - [ ] [2023] Incorporating neuro-inspired adaptability for continual learning in artificial intelligence.
 - [ ] [2023] Catalyzing next-generation Artificial Intelligence through NeuroAI - [paper](https://www.nature.com/articles/s41467-023-37180-x)
 - [ ] [2023] Blake Richards: The study of plasticity has always been about gradients. <https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP282747>
