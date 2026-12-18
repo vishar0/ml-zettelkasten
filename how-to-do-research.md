@@ -57,4 +57,4 @@
 - [ ] [2021] [Chris Olah] [Research Taste Exercises](https://colah.github.io/notes/taste/)
 - [x] [2009] [Uri Alon] [How to Choose a Good Scientific Problem](https://www.cell.com/molecular-cell/fulltext/S1097-2765(09)00641-8)
 - [ ] [2022] [Michael Nielsen] [Notes on Creative Context](https://michaelnotebook.com/creative_context/index.html)
-- [ ] [2022] [Michael Nielsen, Kanjun Qiu] [A Vision of Metascience](https://scienceplusplus.org/metascience/index.html)
+- [ ] [2022] [Michael Nielsen] [A Vision of Metascience](https://scienceplusplus.org/metascience/index.html)
