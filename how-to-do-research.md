@@ -65,3 +65,6 @@
 - [ ] [2022] [MichaelNielsen] [A Vision of Metascience](https://scienceplusplus.org/metascience/index.html)
 - [ ] [2026] [MichaelNielsen] [Developing creative identity](https://michaelnotebook.com/dci/index.html)
 - [ ] [2021] [RomanLeventov] [Review of "Why Greatness Cannot Be Planned"](https://engineeringideas.substack.com/p/review-of-why-greatness-cannot-be) — [[books]]
+- [ ] [1974] [RichardFeynman] [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm)
+- [ ] [2015] [TerenceTao] [Work hard](https://terrytao.wordpress.com/career-advice/work-hard/)
+- [ ] [2020] [TerenceTao] [A Close Call: How a Near Failure Propelled Me to Succeed](https://gwern.net/doc/www/www.ams.org/48fa12633c0401a0792a774c26753ec4eef40864.pdf)
