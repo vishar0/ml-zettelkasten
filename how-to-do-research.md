@@ -9,6 +9,8 @@
 
 ---
 
+## Main
+
 - [x] [2020] [JohnSchulman] [An Opinionated Guide to ML Research](http://joschu.net/blog/opinionated-guide-ml-research.html)
   - > **Honing Your Taste**
     - > Your ability to choose the right problems to work on is even more important than your raw technical skill. This taste in problems is something you’ll develop over time by watching which ideas prosper and which ones are forgotten. You’ll see which ones serve as building blocks for new ideas and results, and which ones are ignored because they are too complicated or too fragile, or because the incremental improvement is too small.
@@ -53,8 +55,13 @@
       - > ven if people have spent enough time on self-development that they have a realistic chance of attacking big problems, they still may not. The reason is that they have a fear of working on something unsuccessfully. Imagine Andrew Wiles feeling if he had worked on Fermat’s Last Theorem for several decades, and completely failed. For most people, the fear of ending up in such a situation is enough to discourage them from doing this.
       - > The great mathematician Andrei Kolmogorov described an interesting trick that he used to get around this problem. Rather than investing all his time and effort on attacking the problem, he’d put the problem into a larger context. He’d announce a seminar series in which he’d lecture on material that he thought would be related to the problem. He’d write a set of lecture notes (often turning into a book) on material related to the problem. That way, he lowered the psychological pressure on himself. Rather than investing all his effort in an attack on the problem – which might ultimately be a complete waste of time – he knew that he’d produce something of value. By making the research process part of a larger endeavour, he ensured that the process was a success no matter how it came out, even if he failed to solve the problem, or was scooped by someone else. It’s a case of not putting all of one’s psychological eggs in one basket.
       - > Richard Feynman described a related trick. He said that when he started working on a problem he would try to convince himself that he had some kooky insight into the problem that it was very unlikely anybody else had. He admitted that very often this belief was erroneous, or that, even if original, his initial insight often wasn’t very good. But he claimed that he found that he could fool himself into thinking that he had the “inside track” on the problem as a result, and this was essential to getting up the forward momentum necessary to really make a big dint in a difficult problem.
+
+## Additional Reading
+
 - [x] [2017] [ChrisOlah] [Research Debt](https://distill.pub/2017/research-debt/)
 - [ ] [2021] [ChrisOlah] [Research Taste Exercises](https://colah.github.io/notes/taste/)
 - [x] [2009] [UriAlon] [How to Choose a Good Scientific Problem](https://www.cell.com/molecular-cell/fulltext/S1097-2765(09)00641-8)
 - [ ] [2022] [MichaelNielsen] [Notes on Creative Context](https://michaelnotebook.com/creative_context/index.html)
 - [ ] [2022] [MichaelNielsen] [A Vision of Metascience](https://scienceplusplus.org/metascience/index.html)
+- [ ] [2026] [MichaelNielsen] [Developing creative identity](https://michaelnotebook.com/dci/index.html)
+- [ ] [2021] [RomanLeventov] [Review of "Why Greatness Cannot Be Planned"](https://engineeringideas.substack.com/p/review-of-why-greatness-cannot-be) — [[books]]
