@@ -1,7 +1,7 @@
 # LessWrong
 
 - **Created**: 2025-10-13
-- **Last Updated**: 2026-12-17
+- **Last Updated**: 2026-12-18
 - **Status**: `Not Started`
 - **Related**:
   - [[schmidhuber]] — his essays and historical write-ups have their own note.
@@ -113,7 +113,7 @@
 - [ ] [2020] [The Scaling Hypothesis](https://gwern.net/scaling-hypothesis)
 - [ ] [2025] [Guardian Angels: LLM Personalization for Productivity and Security](https://gwern.net/guardian-angel)
 - [ ] [2026] [Towards a Better Hutter Prize](https://gwern.net/hutter-prize) - [[compression]]
-- [1986] [RichardHamming] *You and Your Research* (Gwern mirror) — see [[how-to-do-research]]
+- [[how-to-do-research]] [1986] [You and Your Research](https://gwern.net/doc/science/1986-hamming)
 
 ## [Michael Nielsen](https://michaelnotebook.com/)
 

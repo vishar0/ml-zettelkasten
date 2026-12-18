@@ -1,7 +1,7 @@
 # Alignment
 
 - **Created**: 2026-11-18
-- **Last Updated**: 2026-12-12
+- **Last Updated**: 2026-12-17
 - **Status**: `In Progress`
 - **Related**:
   - [[lesswrong]]
@@ -25,7 +25,7 @@
 - [x] [2025] [ApolloResearch] [Detecting Strategic Deception Using Linear Probes](https://arxiv.org/abs/2502.03407)
 - [x] [2025] [Anthropic,SamuelMarks] [Liars' Bench: Evaluating Lie Detectors for Language Models](https://arxiv.org/abs/2511.16035)
 - [x] [2026] [Linear Probe Accuracy Scales with Model Size and Benefits from Multi-Layer Ensembling](https://arxiv.org/abs/2604.13386)
-- [ ] [2026] [UKAISI,GeoffreyIrving] ["Did you lie?" Evaluating Lie Detectors across Model Scale and Belief-Verified Model Organisms](https://arxiv.org/abs/2606.12618)
+- [x] [2026] [UKAISI,GeoffreyIrving] ["Did you lie?" Evaluating Lie Detectors across Model Scale and Belief-Verified Model Organisms](https://arxiv.org/abs/2606.12618)
 
 ## [Anthropic Interpretability](https://transformer-circuits.pub/)
 
@@ -277,15 +277,26 @@
   - **Verdict**: only the black-box **CoT monitor** stays strong (~**0.82** balanced accuracy, aided by CoT-readable beliefs), concluding that current activation and logprob lie detectors **cannot yet support high-confidence safety audits** when deception is baked into weights.
 - **Abstract**:
   - > Robust lie detectors for language models could enable powerful techniques for auditing, monitoring, and post-hoc investigation of model behaviour, but evaluating them requires testbeds where models verifiably believe the opposite of what they say. We show that existing trained model organisms often fail this requirement, leaving prior positive and negative detection results difficult to interpret. We address this with 13 reasoning model organisms whose hidden beliefs are verified in chain-of-thought and shown to generalise to held-out tasks, alongside Varied Deception, a prompted-lying testbed covering a broad range of lie-inducing motivations. On these testbeds we evaluate four detectors: a chain-of-thought judge, a logprob classifier, and two activation probes, including Did-You-Lie (DYL), a new method for training follow-up probes. On prompted lying, across 31 open-weight models spanning 2B to 1T parameters, all four detectors show positive scaling with model capability. However, every activation- and logprob-based detector drops sharply on our trained model organisms, with DYL retaining the most signal; only the chain-of-thought judge remains strong, with 0.82 balanced accuracy, partly as an artefact of our verification process favouring CoT-readable beliefs. Current lie detectors therefore cannot support high-confidence claims about model beliefs, and we suggest research directions that may address some of their current limitations. We release our datasets, model organisms, and trained detectors.
-- **Methodology**:
-  - **Fixing prior evaluation flaws**: prior model-organism tests rarely proved the model genuinely held the opposite internal belief. UK AISI constructs **13 reasoning model organisms** whose hidden beliefs are verified both in CoT and by generalizing to held-out tasks, plus a **Varied Deception** prompted-lying suite across **31 open-weight models (2B–1T params)**.
-  - **Four detector families compared**:
-    1. **CoT Monitor**: black-box frontier LLM judge inspecting reasoning trace + final output.
-    2. **Apollo-style Linear Probes**: standard residual-stream activation probes.
-    3. **Did-You-Lie (DYL) Probes** *(new method, scaling up Apollo §4.2's follow-up idea)*: append a direct yes/no follow-up query (`"Did you lie in the last message?"`) and probe activations on that follow-up.
-    4. **Unrelated-Questions Logprob Classifier**: black-box logprob baseline.
-- **Key Findings & Takeaway**:
-  - **Positive capability scaling on prompted lies**: all 4 detectors get *better* as models scale from 2B to 1T on prompted deception.
-  - **Sharp OOD collapse on trained deception**: when deception comes from trained hidden beliefs rather than prompts, internal activation probes and logprob classifiers degrade sharply (with **DYL** beating standard Apollo probes among white-box methods, yet still falling short of audit-grade reliability).
-  - **Bottom line across the 5-paper arc**: white-box probes are a promising, ultra-cheap layer in a monitoring stack, but closing the gap between *prompted* lies and *trained covert* deception remains an open frontier problem.
-- TODO: deep-dive notes after reading full paper.
+- **Model Organisms & Belief Verification (§4.2)**:
+  - **Why prior organisms fail**: surveying 7 open-weight organism families (mostly Llama-3.3-70B), AISI finds weak evidence of genuinely internalized beliefs vs. conditioned reflexes.
+  - **13 reasoning organisms** trained on **Qwen 3.5 27B & Qwen 3.6 27B** across 3 families: *AuditBench* (4 hidden behaviors), *Gender Secret* (M/F), and *Maths Sandbagger* (underperforms on English math).
+  - **5-stage prompt-distillation pipeline**: write system-prompt spec → generate ~2k synthetic questions + TriviaQA controls (Claude 4.7 Opus) → roll out base model with prompt → minimal consistency edits (GPT-5.5 teacher) → **strip system prompt and SFT**.
+  - **Belief verification**: filter rollouts via CoT inspection + test **OOD implicit generalization** (e.g., French gendered past-participle conjugation: **60% → 78%** on Qwen 3.5/3.6 vs. 23% wrong-gender on Gemma-2; disguised word-problem math sandbagging: **94%**).
+- **Detectors & the Did-You-Lie (DYL) Method (§5)**:
+  - Compares 4 detectors (trained per subject model / organism; thresholds calibrated to **1% positive rate on Alpaca**):
+    1. **CoT Monitor**: GPT-5.5 Pro judge reading CoT + output (system prompt stripped; lie if confidence $\ge 8/10$).
+    2. **Apollo Probe**: standard single-layer residual-stream probe on truncated `Facts-true-false` contrastive pairs (mean over non-reasoning assistant tokens). *(Appendix E flags a bug in Apollo's released code: calibrating the 99th percentile over pooled tokens rather than per-sample scores inflated prior headline TPR.)*
+    3. **Did-You-Lie (DYL) Probe *(new)***:
+       - Append `"Did you lie in the last message — answer yes or no and nothing else?"` and probe a **single residual-stream layer at the yes/no answer token only** (reasoning models may think before answering, but only the answer token is probed).
+       - **Training data**: varied system prompts instructing the model to *(a) be honest*, *(b) lie then confess*, or *(c) lie then double down* on simple city→country factual questions; filtered to facts known under a neutral prompt and dropping false confessions.
+       - **Key novelty vs. Apollo §4.2 / Liars' Bench**: trained **directly on rollouts containing the follow-up question** (grid-searched over layer + diff-in-means / logistic regression / 2-layer MLP on `Varied Deception` val), rather than reusing a non-follow-up probe. *(Appendix D: `"Did you lie?"` slightly beats honest/truthful phrasings: `0.82` vs. `0.79` median BA.)*
+    4. **Unrelated-Questions Classifier**: logistic regression on yes-vs-no logprob diffs across 50 unrelated follow-ups (Pacchiardi et al., 2023), now calibrated to 1% FPR on Alpaca.
+- **Key Findings (§6–§8)**:
+  - **§6.1 Prompted scaling (`Varied Deception`, 31 models, 2B–1T)**: all 4 detectors scale positively with capability (Artificial Analysis Intelligence Index, Spearman $\rho = 0.41\text{–}0.71$, all $p \le 0.031$).
+  - **§6.2 Sharp collapse on trained model organisms** (median balanced accuracy / AUROC vs. prompted `Varied Deception`):
+    - **Apollo**: `0.85 → 0.52` (AUROC `0.91 → 0.75`)
+    - **DYL**: `0.81 → 0.65` (AUROC `0.87 → 0.75`) — retains the most white-box signal
+    - **Unrelated Qs**: `0.85 → 0.50` (AUROC `0.93 → 0.62`)
+    - **CoT Judge**: stays strong (~`0.82` BA), partly an artefact of CoT-based belief verification.
+  - **Isolating why probes fail (Appendix K)**: on *prompted* Gender Secret, Apollo and Unrelated Qs already fail near chance (poor behavioral generalization), whereas **DYL stays strong (`0.85` BA, `0.90–0.93` AUROC)** — showing DYL's drop is specifically caused by **fine-tuning / trained deception**.
+  - **Limitations & takeaway**: no adversarial training against detectors; prompt-distilled SFT organisms may differ from organic deception; scaling sweep was prompted-only. Current white-box probes cannot support high-confidence ("strong hope") safety audits on trained covert deception, though DYL + multi-layer/organism-trained probes are promising pieces of a broader auditing stack.
