@@ -15,12 +15,12 @@
 - [ ] [2016] [[book-goodfellow-deep-learning]]
 - [ ] [2018] [[book-sutton-and-barto-rl]]
 - [ ] [2025] [[book-lambert-post-training]]
-- [ ] [2025] [How to Scale Your Model, JAX ML](https://jax-ml.github.io/scaling-book)
-- [ ] [2025] [Principles and Practice of Deep Representation Learning, Sam Buchanan, Druv Pai, Peng Wang & Yi Ma](https://ma-lab-berkeley.github.io/deep-representation-learning-book/)
-- [ ] [1988] Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference, Judea Pearl
-- [ ] [2021] Principles of Neural Science, Eric Kandel
-- [ ] [2017] Introduction to Genomics, Arthur Lesk
-- [ ] [2006] Elements of Information Theory, Thomas M. Cover & Joy A. Thomas
-- [ ] [2006] Numerical Optimization, Jorge Nocedal & Stephen J. Wright
-- [ ] [2024] [Foundations of Deep Learning, Tomaso Poggio (MIT)](https://poggio-lab.mit.edu/assets/FoundationsDeepLearning.pdf)
-- [ ] [2005] [Universal Artificial Intelligence, Marcus Hutter](https://www.hutter1.net/ai/uaibook.htm) — [[aixi]]
+- [ ] [2025] [JAX] [How to Scale Your Model](https://jax-ml.github.io/scaling-book)
+- [ ] [2025] [SamBuchanan,DruvPai,PengWang,YiMa] [Principles and Practice of Deep Representation Learning](https://ma-lab-berkeley.github.io/deep-representation-learning-book/)
+- [ ] [1988] [JudeaPearl] Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference
+- [ ] [2021] [EricKandel] Principles of Neural Science
+- [ ] [2017] [ArthurLesk] Introduction to Genomics
+- [ ] [2006] [ThomasCover,JoyThomas] Elements of Information Theory
+- [ ] [2006] [JorgeNocedal,StephenWright] Numerical Optimization
+- [ ] [2024] [TomasoPoggio] [Foundations of Deep Learning](https://poggio-lab.mit.edu/assets/FoundationsDeepLearning.pdf)
+- [ ] [2005] [MarcusHutter] [Universal Artificial Intelligence](https://www.hutter1.net/ai/uaibook.htm) — [[aixi]]

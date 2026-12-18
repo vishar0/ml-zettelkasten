@@ -14,8 +14,8 @@
 ---
 
 - [ ] [2016] [[thesis-maclaurin-autograd]]
-- [ ] [2016] [John Schulman] [Optimizing Expectations: From Deep Reinforcement Learning to Stochastic Computation Graphs](http://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/Archive/EECS-2016-217.pdf)
-- [ ] [2013] [Ilya Sutskever] [Training Recurrent Neural Networks](https://hdl.handle.net/1807/36012)
-- [ ] [2009] [David Silver] [Reinforcement Learning and Simulation-Based Search in Computer Go](https://incompleteideas.net/papers/Silver-PhD-thesis.pdf)
-- [ ] [2008] [Shane Legg] [Machine Super Intelligence](http://www.vetta.org/documents/Machine_Super_Intelligence.pdf) — [[aixi]]
-- [ ] [1984] [Richard Sutton] [Temporal Credit Assignment in Reinforcement Learning](http://incompleteideas.net/sutton-thesis-84.pdf)
+- [ ] [2016] [JohnSchulman] [Optimizing Expectations: From Deep Reinforcement Learning to Stochastic Computation Graphs](http://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/Archive/EECS-2016-217.pdf)
+- [ ] [2013] [IlyaSutskever] [Training Recurrent Neural Networks](https://hdl.handle.net/1807/36012)
+- [ ] [2009] [DavidSilver] [Reinforcement Learning and Simulation-Based Search in Computer Go](https://incompleteideas.net/papers/Silver-PhD-thesis.pdf)
+- [ ] [2008] [ShaneLegg] [Machine Super Intelligence](http://www.vetta.org/documents/Machine_Super_Intelligence.pdf) — [[aixi]]
+- [ ] [1984] [RichardSutton] [Temporal Credit Assignment in Reinforcement Learning](http://incompleteideas.net/sutton-thesis-84.pdf)
